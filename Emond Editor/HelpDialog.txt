@@ -1,0 +1,54 @@
+Rab Android - Help
+==================
+
+Features:
+---------
+1. Learned Words Management
+   - Add new words or groups of synonyms using the toolbar buttons.
+   - Duplicate words are prevented (case-sensitive).
+   - View all learned words with the 'Words' button.
+
+2. Learned Sentences
+   - Teach the AI new sentences in learning mode.
+   - View all learned sentences with the 'Sentences' button.
+   - Add A sentence in textbox in learn Mode in textBox and click send
+3. Chat and AI Response
+   - Use the main chat box to interact with the AI.
+   - The AI learns new question/response pairs.
+   - Spell correction is automatic.
+   - Chat history is remembered.
+   - The AI auto-replies to 'thank you'.
+
+4. Diary Feature
+   - Type 'add diary' to start diary mode.
+   - Enter your diary entry and title when prompted.
+   - Type 'end diary' to exit diary mode.
+   - Use 'list diary' to view entries, or 'delete diary <title>' to remove entries.
+
+5. Appointment Feature
+   - Type 'add appointment' to add a new appointment.
+   - Use 'list appointment' to view all appointments.
+   - Use 'delete appointment <Name>' to remove an appointment.
+
+6. Antivirus Feature
+   - Use the antivirus toolbar button to scan files for viruses.
+   - Supports wildcards and hash-based detection.
+   - Infected lines are removed or files are quarantined.
+
+7. File Watchers
+   - Learned words and sentences reload automatically when files change.
+
+8. User Management
+   - Add, delete, or select users with chat commands (e.g., 'add user <name>' Load User <List>' Delete User <Name>).
+
+9. Word Frequency
+   - View word frequency statistics with the toolbar button.
+
+10. About Box
+    - Shows application info and credits.
+11. Commands
+    - To Make A Diary (Add Diary, End Diary, List Diary, Delete Diary <Title>)
+    - To Add an Appointment Reminder (Add appointment, Delete appointment <Name>, List appointment)
+    - How To Add A User (Add User <Name>, Load User List, Delete User <user name>)
+
+For more details, see the README.txt file.
